@@ -1,7 +1,7 @@
 # AFAC —《杀戮尖塔 2》通用人物模组 AI 测试与自优化框架架构规范
 
 > **作者**：[Cloudawolf](https://github.com/Cloudawolf)
-> **开源协议**：MIT License
+> **开源协议**：GPL-3.0 License（仅约束框架代码；角色配置模板 `character_profile.json` 与导出统计报告不受 GPL 传染约束）
 > **文档状态**：v1.0（设计评审稿 — 确认后再启动编码）
 > **目标游戏**：*Slay the Spire 2*（Godot 4.5+ / C# .NET 9.0 原生模组加载架构，核心命名空间 `MegaCrit.Sts2.Core`）
 > **工作区**：`d:\work\project\tryslaymod\AFAC`
