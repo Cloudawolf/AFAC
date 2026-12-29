@@ -3,7 +3,7 @@
 面向《杀戮尖塔 2》（*Slay the Spire 2*）人物模组作者的**通用自动化测试、平衡性统计与类 LoRA 策略自优化框架**。
 
 > **作者**：[Cloudawolf](https://github.com/Cloudawolf)
-> **开源协议**：[GPL-3.0 License](./LICENSE)（GNU General Public License v3.0）
+> **开源协议**：[MPL-2.0 License](./LICENSE)（Mozilla Public License 2.0）
 > **当前状态**：架构规范设计完成（待确认后进入 Phase 1 编码）
 
 ## 核心特性（规划）
@@ -34,6 +34,6 @@
 
 ## License
 
-本项目基于 [GNU General Public License v3.0 (GPL-3.0)](./LICENSE) 开源，Copyright (c) 2026 Cloudawolf。
+本项目基于 [Mozilla Public License 2.0 (MPL-2.0)](./LICENSE) 开源，Copyright (c) 2026 Cloudawolf。
 
-> **说明**：GPL-3.0 仅约束 AFAC 框架及衍生源码。人物模组作者创建、导入或导出的 `character_profile.json` 配置模板、建档元数据与各类统计报告（`CSV` / `JSON` / `report.html` / `balance_digest`）属于数据与配置文件，不受 GPL-3.0 代码传染性约束。
+> **说明**：MPL-2.0 为文件级弱传染协议——对 AFAC 原有源码文件的修改需继续以 MPL-2.0 开源回馈；第三方人物模组引用 AFAC 接口进行适配、新增独立扩展文件，以及作者创建或导出的 `character_profile.json` 配置模板与各类统计报告（`CSV` / `JSON` / `report.html` / `balance_digest`）均不受传染约束。
