@@ -1,0 +1,32 @@
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+TestResults/
+coverage/
+
+# Godot 4 / STS2 Modding
+.godot/
+*.import
+*.pck
+sts2.dll
+
+# Rider / VS Code / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# AFAC local runtime outputs (do not commit player runs or tokens)
+sync_queue/
+crashes/
+exports/
+*.local.json
+.env
+.dev.vars
+node_modules/
